@@ -11,9 +11,9 @@ import (
 	"os"
 
 	"github.com/BurntSushi/toml"
-	. "github.com/digisan/go-generics/v2"
-	dt "github.com/digisan/gotk/data-type"
-	"github.com/digisan/gotk/strs"
+	. "github.com/nsip/go-generics"
+	dt "github.com/nsip/gotk/data-type"
+	"github.com/nsip/gotk/strs"
 	"gopkg.in/yaml.v3"
 )
 

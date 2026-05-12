@@ -5,7 +5,7 @@ import (
 	"sync"
 
 	"github.com/dgraph-io/badger/v4"
-	lk "github.com/digisan/logkit"
+	lk "github.com/nsip/logkit"
 )
 
 var (

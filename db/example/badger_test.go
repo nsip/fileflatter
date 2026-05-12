@@ -5,8 +5,8 @@ import (
 	"testing"
 
 	"github.com/dgraph-io/badger/v4"
-	bdb "github.com/digisan/fileflatter/db/badgerdb"
-	. "github.com/digisan/go-generics/v2"
+	bdb "github.com/nsip/fileflatter/db/badgerdb"
+	. "github.com/nsip/go-generics"
 )
 
 type myObject struct {
