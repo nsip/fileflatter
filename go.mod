@@ -1,16 +1,14 @@
-module github.com/digisan/fileflatter
+module github.com/nsip/fileflatter
 
-go 1.21
-
-toolchain go1.21.0
+go 1.23.0
 
 require (
 	github.com/BurntSushi/toml v1.3.2
 	github.com/dgraph-io/badger/v4 v4.2.0
-	github.com/digisan/go-generics v0.4.0
-	github.com/digisan/gotk v0.4.0
-	github.com/digisan/logkit v0.2.7
 	github.com/google/uuid v1.3.0
+	github.com/nsip/go-generics v0.6.0
+	github.com/nsip/gotk v0.6.0
+	github.com/nsip/logkit v0.4.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -31,7 +29,7 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	go.opencensus.io v0.24.0 // indirect
-	golang.org/x/net v0.14.0 // indirect
-	golang.org/x/sys v0.11.0 // indirect
+	golang.org/x/net v0.38.0 // indirect
+	golang.org/x/sys v0.31.0 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
 )

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	. "github.com/digisan/go-generics/v2"
-	"github.com/digisan/gotk/strs"
+	. "github.com/nsip/go-generics"
+	"github.com/nsip/gotk/strs"
 )
 
 func GetCSVObjects(fm map[string]any, indices ...int) (rt []map[string]any) {
